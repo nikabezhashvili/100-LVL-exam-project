@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="../imgs/other/Gaming Controller.png">
+    <title>GameZone</title>
+    <link rel="stylesheet" href="../css/register.css">
+</head>
+
+<body>
+
+    <div id="par">
+
+        <div id="top">
+            <img src="../imgs/other/Gaming Controller.png">
+            <div>
+                <h2>Create <b>Account</b></h2>
+                <p>Join GameZone and start your journey!</p>
+            </div>
+        </div>
+
+        <form id="myForm">
+            <div id="d1">
+                <div>
+                    <img src="../imgs/other/person.png">
+                    <input type="text" placeholder="Username" id="username" name="username" required>
+                </div>
+                <p id="usernameEror"></p>
+            </div>
+            <div id="d2">
+                <div>
+                    <img src="../imgs/other/mail.png">
+                    <input type="email" placeholder="Email Address" id="email" name="email" required>
+                </div>
+                <p id="emailEror"></p>
+            </div>
+            <div>
+                <div>
+                    <img src="../imgs/other/lock.png">
+                    <input type="password" placeholder="Password" id="password" name="password" required>
+                    <img src="../imgs/other/visibility_off.png" id="eye1">
+                </div>
+                <p id="passwordEror"></p>
+            </div>
+            <div>
+                <div>
+                    <img src="../imgs/other/lock.png">
+                    <input type="password" placeholder="Confrim Password" id="Confrim_password" name="Confrim_password" required>
+                    <img src="../imgs/other/visibility_off.png" id="eye2">
+                </div>
+                <p id="ConfrimPasswordEror"></p>
+            </div>
+            <button type="submit">Register</button>
+        </form>
+
+        <div id="bottom">
+            <div class="divider">
+                <span>or</span>
+            </div>
+
+            <p>Already have an account? <a href="./html/login.html">Login</a></p>
+        </div>
+
+    </div>
+
+    <script src="../js/register.js"></script>
+
+</body>
+
+</html>

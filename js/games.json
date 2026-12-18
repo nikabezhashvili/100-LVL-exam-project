@@ -1,0 +1,142 @@
+[
+    {
+        "id": 1,
+        "name": "Grand Theft Auto VI",
+        "features": "Action | Open World",
+        "price": "$69.99",
+        "image": "../imgs/games/GTA6.png"
+    },
+    {
+        "id": 2,
+        "name": "Elden Ring",
+        "features": "RPG | Fantasy",
+        "price": "$59.99",
+        "image": "../imgs/games/Eldin_ring.png"
+    },
+    {
+        "id": 3,
+        "name": "Call of Duty: Modern Warfare III",
+        "features": "Shooter | Action",
+        "price": "$69.99",
+        "image": "../imgs/games/MW3.png"
+    },
+    {
+        "id": 4,
+        "name": "EA Sports FC 25",
+        "features": "Sports | Simulation",
+        "price": "$59.99",
+        "image": "../imgs/games/EA_Sports_FC_25.png"
+    },
+    {
+        "id": 5,
+        "name": "Cyberpunk 2077",
+        "features": "RPG | Open World",
+        "price": "$49.99",
+        "image": "../imgs/games/Cyberpunk.png"
+    },
+    {
+        "id": 6,
+        "name": "Red Dead Redemption 2",
+        "features": "Action | Adventure",
+        "price": "$39.99",
+        "image": "../imgs/games/RDR2.png"
+    },
+    {
+        "id": 7,
+        "name": "Starfield",
+        "features": "RPG | Space",
+        "price": "$59.99",
+        "image": "../imgs/games/Starfield.png"
+    },
+    {
+        "id": 8,
+        "name": "The Last of Us Part I",
+        "features": "Action | Story Rich",
+        "price": "$49.99",
+        "image": "../imgs/games/The_Last_of_Us_Part_I.png"
+    },
+    {
+        "id": 9,
+        "name": "God of War Ragnarök",
+        "features": "Action | Adventure",
+        "price": "$69.99",
+        "image": "../imgs/games/God_of_War_Ragnarök.png"
+    },
+    {
+        "id": 10,
+        "name": "Hogwarts Legacy",
+        "features": "RPG | Open World",
+        "price": "$59.99",
+        "image": "../imgs/games/Hogwarts_Legacy.png"
+    },
+    {
+        "id": 11,
+        "name": "Assassin's Creed Shadows",
+        "features": "Action | Stealth",
+        "price": "$69.99",
+        "image": "../imgs/games/Assassin's_Creed_Shadows.png"
+    },
+    {
+        "id": 12,
+        "name": "Forza Horizon 5",
+        "features": "Racing | Open World",
+        "price": "$59.99",
+        "image": "../imgs/games/Forza_Horizon_5.png"
+    },
+    {
+        "id": 13,
+        "name": "F1 25",
+        "features": "Racing | Simulation",
+        "price": "$59.99",
+        "image": "../imgs/games/F1_25.png"
+    },
+    {
+        "id": 14,
+        "name": "NBA 2K25",
+        "features": "Sports | Basketball",
+        "price": "$69.99",
+        "image": "../imgs/games/NBA_2K25.png"
+    },
+    {
+        "id": 15,
+        "name": "Mortal Kombat 1",
+        "features": "Fighting | Multiplayer",
+        "price": "$49.99",
+        "image": "../imgs/games/Mortal_Kombat_1.png"
+    },
+    {
+        "id": 16,
+        "name": "Tekken 8",
+        "features": "Fighting | Competitive",
+        "price": "$69.99",
+        "image": "../imgs/games/Tekken_8.png"
+    },
+    {
+        "id": 17,
+        "name": "Valorant",
+        "features": "FPS | Tactical",
+        "price": "Free",
+        "image": "../imgs/games/Valorant.png"
+    },
+    {
+        "id": 18,
+        "name": "Alan Wake 2",
+        "features": "Horror | Story Rich",
+        "price": "$49.99",
+        "image": "../imgs/games/Alan_Wake_2.png"
+    },
+    {
+        "id": 19,
+        "name": "Rainbow Six Siege",
+        "features": "FPS | Strategy",
+        "price": "$19.99",
+        "image": "../imgs/games/Rainbow_Six_Siege.png"
+    },
+    {
+        "id": 20,
+        "name": "Battlefield 2042",
+        "features": "FPS | Warfare",
+        "price": "$29.99",
+        "image": "../imgs/games/Battlefield_2042.png"
+    }
+]

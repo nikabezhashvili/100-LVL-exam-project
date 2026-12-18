@@ -1,0 +1,146 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-image: url(../imgs/start/bg_photo_registr_and_login.png);
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: sans-serif;
+}
+
+#par{
+    border: 2px solid rgb(38, 27, 96);
+    border-radius: 8px;
+    padding: 0 3% 1.5% 3%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background-color: #0B0B24;
+}
+/*! ------------------- top --------------- */
+#top{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+#top img{
+    width: 90px;
+    height: 90px;
+}
+
+#top div h2{
+    font-size: 2rem;
+    color: rgb(220, 220, 234);
+}
+#top div h2 b{
+    color: rgb(158, 64, 242);
+}
+
+#top div{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    text-align: center;
+    position: relative;
+    bottom: 3vh;
+}
+
+#top div p {
+    font-size: 14.5px;
+    color: rgb(155, 158, 184);
+}
+
+/*! ------------------- middle --------------- */
+
+#myForm{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#d1 input:nth-child(2), #d2 input:nth-child(2){
+    width: 270px;
+}
+
+#myForm div div{
+    display: flex;
+    align-items: center;
+    border: #181C35 3px solid;
+    width: 330px;
+    height: 60px;
+    border-radius: 12px;
+    gap: 10px;
+    padding-left: 10px;
+}
+
+#myForm div div input{
+    width: 230px;
+    height: 40px;
+    background: none;
+    border: none;
+    padding-left: 8px;
+    color: white;
+    font-size: 1.1rem;
+    outline: none;
+}
+
+#eye1,#eye2{
+    cursor: pointer;
+}
+
+#myForm button{
+    height: 50px;
+    border-radius: 12px;
+    border: none;
+    background-color: #5927EF;
+    color: white;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+
+#myForm div >p{
+    color: red;
+    font-size: 14px;
+    text-align: center;
+}
+/*! ------------------- bottom --------------- */
+
+
+#bottom{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    width: 100%;
+}
+
+.divider {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: #a5a5bd;
+    margin: 25px 0;
+}
+
+.divider::before,.divider::after {
+    content: "";
+    flex: 1;
+    height: 1.5px;
+    background: #292941;
+}
+
+#bottom p{
+    color: rgba(220, 220, 234, 0.8);
+}
+
+#bottom p a{
+    color: #8044E6;
+}

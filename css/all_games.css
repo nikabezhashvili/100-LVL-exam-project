@@ -1,0 +1,176 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    padding: 3vw 4vw;
+    background-color: rgb(8, 18, 29);
+    font-family: sans-serif;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#back{
+    width: 125px;
+    height: 40px;
+    background: none;
+    border-radius: 12px;
+    align-items: center;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    border: 2px solid rgb(117, 97, 199);
+}
+
+#back:hover{
+    box-shadow:
+    0 0 5px #a855f7,
+    0 0 12px #9333ea,
+    0 0 20px #7e22ce;
+    transition: 0.25s ease-out;
+}
+#back:active{
+    transform: scale(0.9);
+    transition: 0.3s;
+}
+#back img{
+    height: 18px;
+}
+
+#game_cards{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6vh;
+    width: 95vw;
+}
+
+#game_cards >div > img{
+    width: 100%;
+    height: 60%;
+    border-radius: 10px 10px 0 0;
+}
+
+
+#game_cards > div{
+    background-color: rgb(10, 16, 33); 
+    width: 21vw;
+    max-height: 42vh;
+    padding-bottom: 8px;
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    border-radius: 12px;
+    box-shadow: 0 0 2px 1.5px rgb(117, 97, 199);
+}
+#game_cards >div > div > div{
+    display: flex;
+    justify-self: center;
+    justify-content: space-between;
+    align-items: center;
+    width: 97%;
+}
+#game_cards >div > div > div button{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 0;
+    margin: 0;
+    border: none;
+    gap: 5px;
+    background-color: rgb(11, 21, 43);
+    width: 100px;
+    height: 40px;
+    border-radius: 10%;
+    padding: 2%;
+    box-shadow: 0px 0px 1.5px 2px rgb(38, 43, 80);
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 0.9rem;
+}
+#game_cards >div > div > div button img{
+    width: 40px;
+}
+#game_cards > div > div button:hover{
+    color: #a855f7;
+    box-shadow:
+    0 0 5px #a855f7,
+    0 0 12px #9333ea,
+    0 0 20px #7e22ce;
+    transition: 0.25s ease-out;
+}
+#game_cards > div > div button:active{
+    transform: scale(0.9);
+    transition: 0.3s;
+}
+#game_cards >div .text{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+#game_cards >div .text h3{
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 1.25rem;
+}
+#game_cards >div .text p{
+    color: rgb(75, 86, 114);
+    font-size: 1.1rem;
+    margin-top: 2px;
+}
+
+.price_and_buy h2{
+    color: rgb(152, 83, 184);
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+body h1{
+    color: white;
+    font-weight: 700;
+    font-size: 2.2rem;
+}
+body h1 b{
+    font-weight: 700;
+    color: #7e22ce;
+}
+
+#shop{
+    width: 125px;
+    height: 40px;
+    background: none;
+    border-radius: 12px;
+    align-items: center;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.25rem;
+    border: 2px solid rgb(117, 97, 199);
+    gap: 5px;
+}
+#shop img{
+    height: 25px;
+}
+
+#btns{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+#shop:hover{
+    box-shadow:
+    0 0 5px #a855f7,
+    0 0 12px #9333ea,
+    0 0 20px #7e22ce;
+    transition: 0.25s ease-out;
+}
+#shop:active{
+    transform: scale(0.9);
+    transition: 0.3s;
+}

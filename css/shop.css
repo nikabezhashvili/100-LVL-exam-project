@@ -1,0 +1,278 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    overflow-x: hidden;
+    font-family: sans-serif;
+    background-color: rgb(8, 18, 29);
+}
+
+header{
+    display: flex;
+    width: 100vw;
+    height: 40vh;
+    align-items: center;
+    padding: 30px;
+}
+
+header > img{
+    height: 40vh;
+    width: 100vw;
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    object-fit: cover;
+    object-position: top;
+}
+
+
+header > div{
+    width: 25vw;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+header > div> button{
+    width: 120px;
+    height: 45px;
+    border-radius: 16px;
+    border: 3px solid #4A0291;
+    display: flex;
+    align-items: center;
+    background-color: #08062C;
+    color: white;
+    font-size: 1.2rem;
+    justify-content: center;
+}
+
+header > div> button> img{
+    height: 20px;
+    width: 25px;
+}
+
+#back:hover{
+    box-shadow:
+    0 0 5px #a855f7,
+    0 0 12px #9333ea,
+    0 0 20px #7e22ce;
+    transition: 0.25s ease-out;
+}
+#back:active{
+    transform: scale(0.9);
+    transition: 0.3s;
+}
+
+header> div > div >img{
+    width: 120px;
+}
+
+header> div > div > h1{
+    background: linear-gradient(
+        90deg,
+        #ffffff 0%,
+        #d8b4fe 35%,
+        #a855f7 65%,
+        #7700ff 100%
+    );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+
+    font-size: 4rem;
+}
+
+header> div > div{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+header > div > p{
+    color: #cbcfdf;
+    font-size: 1.6rem;
+    position: relative;
+    bottom: 16px;
+}
+
+main{
+    display: flex;
+    justify-content: space-evenly;
+    padding: 30px 60px;
+}
+
+
+#left{
+    width: 70vw;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#left>div>div{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 40vw;
+}
+
+#left>div{
+    padding: 15px;
+    border-radius: 25px;
+    height: 26vh;
+    width: 55vw;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: red;
+    background-color: #080F25;
+    gap: 30px;
+    border: 4px solid rgb(117, 97, 199);
+}
+
+#left>div>div>img{
+    width: 300px;
+    height: 150px;
+}
+
+#left>div>div>div{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#left>div>div>div h2{
+    color: white;
+    width: 245px;
+    font-size: 1.6rem
+}
+
+#left>div>div>div h3{
+    color: #667DBF;
+    font-size: 1.3rem;
+}
+
+#left>div>section{
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+#left>div>section h2{
+    font-size: 2rem;
+    color: rgb(117, 97, 199);
+}
+
+#left>div>section button{
+    width: 50px;
+    height: 50px;
+    background: none;
+    border-radius: 12px;
+    align-items: center;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    border: 2px solid rgb(117, 97, 199);
+}
+
+#left>div>section button:hover{
+    box-shadow:
+    0 0 5px #a855f7,
+    0 0 12px #9333ea,
+    0 0 20px #7e22ce;
+    transition: 0.35s ease-out;
+}
+
+#left>div>section button:active{
+    transform: scale(0.9);
+    transition: 0.3s;
+}
+
+#left>div>section button img{
+    width: 35px;
+    height: 35px;
+}
+
+#right{
+    position: sticky;
+    top: 20px;
+    z-index: 1;
+    width: 20vw;
+    height: 50vh;
+    background-color: #0C0938;
+    border-radius: 20px;
+    border: 3px solid #7700ff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+#right button{
+    width: 170px;
+    height: 60px;
+    background: none;
+    border-radius: 12px;
+    padding: 10px;
+    align-items: center;
+    color: white;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    border: 2px solid rgb(117, 97, 199);
+}
+#right button img{
+    width: 35px;
+    height: 35px;
+}
+
+#right button:hover{
+    box-shadow:
+    0 0 5px #a855f7,
+    0 0 12px #9333ea,
+    0 0 20px #7e22ce;
+    transition: 0.35s ease-out;
+}
+
+#right button:active{
+    transform: scale(0.9);
+    transition: 0.3s;
+}
+
+
+#line{
+    display: flex;
+    align-items: center;
+    color: #a5a5bd;
+    margin: 25px 0;
+    width: 70%;
+}
+#line::before,#line::after{
+    content: "";
+    flex: 1;
+    height: 2.5px;
+    background: #7A03FD;
+}
+
+#right h2{
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 2rem;
+}
+#right h1{
+    color: #9A03FC;
+    font-size: 3rem;
+}
+
+#ErorText{
+    color: red;
+    font-size: 3rem;
+    width: 575px;
+    display: none;
+}
