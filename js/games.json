@@ -138,12 +138,5 @@
         "features": "FPS | Warfare",
         "price": "$29.99",
         "image": "../imgs/games/Battlefield_2042.png"
-    },
-    {
-        "id": 21,
-        "name": "საზანგეთი 1",
-        "features": "FPS | Warfare",
-        "price": "$29.99",
-        "image": "../imgs/games/Alan_Wake_2.png"
     }
 ]
